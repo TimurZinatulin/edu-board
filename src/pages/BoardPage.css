@@ -1,0 +1,99 @@
+.board-page {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.board-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 20px;
+  background: linear-gradient(180deg, #151c26 0%, #111822 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  flex-shrink: 0;
+}
+
+.board-header__title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.board-header__icon {
+  font-size: 1.5rem;
+}
+
+.board-header__title h1 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.board-header__title p {
+  margin: 0;
+  font-size: 0.7rem;
+  color: rgba(232, 238, 245, 0.45);
+}
+
+.board-header__hints {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 0.7rem;
+  color: rgba(232, 238, 245, 0.4);
+}
+
+.board-header__hints kbd {
+  display: inline-block;
+  padding: 2px 5px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(232, 238, 245, 0.7);
+  font-size: 0.65rem;
+  font-weight: 600;
+}
+
+.board-header__user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.board-header__name {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: rgba(232, 238, 245, 0.75);
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.board-header__signout {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(232, 238, 245, 0.7);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.board-header__signout:hover {
+  background: rgba(248, 113, 113, 0.15);
+  border-color: rgba(248, 113, 113, 0.35);
+  color: #fca5a5;
+}
+
+.board-main {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
